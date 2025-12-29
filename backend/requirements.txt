@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+pydantic
+python-dotenv
+sqlalchemy
+asyncpg
+alembic
+vaderSentiment
+groq
+transformers
+torch
+tf-keras
